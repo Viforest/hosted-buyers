@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hosted Buyer Programme | Q-FAIR 2027 – Quy Nhon International Outdoor Fair</title>
+<meta name="description" content="Join the Q-FAIR 2027 Hosted Buyer Programme in Quy Nhon, Vietnam, 5–8 March 2027. Return flight, hotel, transfers, factory visit and 5+ pre-arranged meetings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;200;300;400;500;600;700;800&family=Mulish:wght@400;800&display=swap" rel="stylesheet">
+<style>
+/* Kích thước, màu, font lấy trực tiếp từ file Figma "website" (frame landing page, rộng 1270px) */
+:root{
+  --navy:#083C65; --blue:#2B5876; --orange:#F17921; --green:#648C3E; --teal:#168F8A; --digit:#40979B;
+  --ink:#231F20; --page:1270px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',system-ui,sans-serif;color:#000;background:#fff;line-height:1.27;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.page{max-width:var(--page);margin:0 auto;position:relative}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{scroll-margin-top:80px}
+
+/* Tiêu đề mục: Bold 40, navy, gạch cam 164×5 cách 15px */
+.h2{font-size:40px;font-weight:700;color:var(--navy);text-transform:uppercase;line-height:51px}
+.h2::after{content:"";display:block;width:164px;height:5px;background:var(--orange);margin:13px auto 0}
+.h2.center{text-align:center}
+.h2.left{text-align:left}.h2.left::after{margin-left:0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:600;font-size:25px;line-height:32px}
+.btn{border:2px solid transparent;transition:background .25s,color .25s,border-color .25s}
+/* Rê chuột vào nút Register: nền trắng, chữ + viền xanh dương */
+.btn[data-register]:hover,.btn-reg-top:hover{background:#fff!important;color:var(--blue)!important;border-color:var(--blue)!important;box-shadow:none}
+.btn-blue{background:var(--blue);color:#FEFFFA;border-radius:15px}
+
+/* ---------- top bar + header (98px như ảnh header trong Figma) ---------- */
+.topbar{background:var(--teal);color:#fff;font-size:12px;font-weight:600;line-height:24px}
+.topbar .wrap{display:flex;justify-content:center;position:relative}
+.topbar .lang{position:absolute;right:24px;top:0;display:flex;gap:6px;color:#111}
+header.site{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 #eee}
+header.site .wrap{display:flex;align-items:center;gap:24px;height:74px}
+header.site .logo img{height:62px;width:auto}
+nav.main{display:flex;gap:18px;margin-left:auto;font-size:13px;font-weight:600;text-transform:uppercase;color:#222}
+nav.main a:hover,nav.main a.active{color:var(--teal)}
+nav.main .dd::after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg) translate(-2px,-2px);margin-left:6px;opacity:.6}
+.search{width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:16px}
+.search svg{width:1em;height:1em}
+.btn-reg-top{border:2px solid #D9694A;transition:background .25s,color .25s,border-color .25s;background:#D9694A;color:#fff;font-weight:700;font-size:13px;padding:9px 18px;border-radius:2px;text-transform:uppercase}
+.menu-btn{display:none;margin-left:auto;background:none;border:0;font-size:28px;color:var(--navy);cursor:pointer}
+
+/* ---------- hero 1270×738 ---------- */
+.hero{position:relative;width:100%;aspect-ratio:1270/738;background:url(assets/img/hero.jpg) center/100% 100% no-repeat;container-type:inline-size}
+.hero-pic{position:absolute;inset:0}
+.hero-map{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero h1{position:absolute;left:7.638cqw;top:5.748cqw;font-weight:800;font-size:5.906cqw;line-height:1.27}
+.hero h1 .l1{display:block;color:var(--navy);text-transform:uppercase}
+.hero h1 .l2{display:block;color:var(--green);line-height:1.07;width:6.7em;margin-top:-.2em}
+.hero h1::after{content:"";display:block;width:11.18cqw;height:.551cqw;background:var(--green);margin-top:1.4cqw}
+.hero .btn-hero{position:absolute;left:7.638cqw;top:36.85cqw;width:31.26cqw;height:4.96cqw;border-radius:1.34cqw;background:var(--orange);color:#000;font-weight:600;font-size:1.969cqw;box-shadow:0 .55cqw .31cqw rgba(255,255,255,.2)}
+
+/* ---------- countdown: ô 58×81, bo 10, cách 3; nhóm cách nhau 45 ---------- */
+.countdown{display:flex;justify-content:center;gap:45px;padding-top:11px}
+.cd-unit{text-align:center;width:119px}
+.cd-digits{display:flex;gap:3px;justify-content:center}
+/* Lật số kiểu flip clock: nửa trên gập xuống, nửa dưới mở ra */
+.cd-digit{position:relative;width:58px;height:81px;color:#fff;font-size:55px;font-weight:800;line-height:1;perspective:300px;display:block}
+.cd-digit::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;margin-top:-.5px;background:#fff;z-index:5}
+.cd-digit .hf{position:absolute;left:0;right:0;height:50%;overflow:hidden;background:var(--digit);backface-visibility:hidden}
+.cd-digit .hf b{position:absolute;left:0;right:0;height:200%;display:grid;place-items:center;font-weight:800}
+.cd-digit .top{top:0;border-radius:10px 10px 0 0}
+.cd-digit .top b{top:0}
+.cd-digit .bot{bottom:0;border-radius:0 0 10px 10px}
+.cd-digit .bot b{top:-100%}
+.cd-digit .flap{z-index:3}
+.cd-digit .flap.top{transform-origin:50% 100%;transform:rotateX(0)}
+.cd-digit .flap.bot{transform-origin:50% 0;transform:rotateX(90deg)}
+.cd-digit.go .flap.top{animation:flipTop .3s ease-in forwards}
+.cd-digit.go .flap.bot{animation:flipBot .3s .3s ease-out forwards}
+@keyframes flipTop{to{transform:rotateX(-90deg);filter:brightness(.8)}}
+@keyframes flipBot{from{transform:rotateX(90deg);filter:brightness(.8)}to{transform:rotateX(0)}}
+.cd-label{font-weight:700;font-size:25px;line-height:32px;margin-top:13px}
+
+/* ---------- vé 100 suất: 1103×444, phần trái 764, phải 339 ---------- */
+.ticket{display:grid;grid-template-columns:764fr 339fr;max-width:1103px;min-height:444px;margin:61px auto 0;border-radius:12px;overflow:hidden;position:relative}
+.ticket .l{background:#2C5877;color:#fff;padding:49px 56px 40px 56px;position:relative}
+.ticket .r{background:#F37A20;text-align:center;padding:80px 20px 40px;display:flex;flex-direction:column;align-items:center;position:relative}
+.ticket .r::before{content:"";position:absolute;left:-1px;top:30px;bottom:30px;border-left:2px dotted #fff}
+.ticket .notch{position:absolute;left:calc(764/1103*100% - 21px);width:42px;height:42px;border-radius:50%;background:#fff;z-index:2}
+.ticket .notch.t{top:-21px}.ticket .notch.b{bottom:-21px}
+.slots{display:flex;align-items:flex-start;gap:20px;height:171px;border-bottom:1px solid #fff;max-width:635px}
+.slots b{font-family:'Mulish',sans-serif;font-weight:800;font-size:100px;line-height:126px;color:var(--orange);letter-spacing:-.02em;width:175px}
+.slots span{font-size:40px;font-weight:800;line-height:41px;color:#FEFFFA;text-transform:uppercase;margin-top:23px}
+.covers{display:flex;gap:54px;margin-top:44px}
+.covers div{width:157px;text-align:center;font-size:20px;font-weight:500;line-height:25px}
+.covers div:last-child{width:168px}
+.covers img{width:50px;height:50px;margin:0 auto 11px}
+.ticket .sup{color:var(--blue);font-weight:800;font-size:25px;line-height:32px;text-transform:uppercase}
+.ticket .amt{font-family:'Mulish',sans-serif;font-size:100px;font-weight:800;line-height:126px;margin-top:17px;color:#000;letter-spacing:-.02em;text-transform:uppercase}
+.ticket .vnd{font-size:30px;font-weight:800;line-height:38px;color:#000;margin-top:-19px}
+.ticket .btn{margin-top:42px;width:251px;height:67px}
+
+/* ---------- about ---------- */
+.about{padding-top:108px;text-align:center}
+.about .lead{max-width:801px;margin:37px auto 0;font-size:20px;font-weight:200;line-height:25px}
+.stats{display:flex;justify-content:space-between;max-width:998px;margin:60px auto 0;text-align:left}
+.stat{width:232px}
+.stat .num{font-family:'Mulish',sans-serif;font-size:50px;line-height:63px;color:var(--ink);font-variant-numeric:tabular-nums}
+.stat .num::after{content:"";display:block;width:182px;height:1px;background:var(--ink);margin-top:9px}
+.stat h3{font-size:20px;font-weight:600;line-height:25px;color:var(--ink);margin-top:18px;text-transform:capitalize}
+.stat p{font-size:18px;font-weight:200;line-height:23px;margin-top:9px;text-transform:capitalize}
+
+/* ---------- ngành hàng: lưới 1131 rộng, khe 9px ---------- */
+.sectors{padding-top:132px}
+.sectors .h2{max-width:714px;margin:0 auto}
+.sector-grid{display:grid;grid-template-columns:559fr 563fr;gap:9px;max-width:1131px;margin:90px auto 0;aspect-ratio:1131/755}
+.sector-right{display:grid;grid-template-rows:1fr 1fr;gap:9px;min-height:0}
+.sector-right .bottom{display:grid;grid-template-columns:1fr 1fr;gap:9px;min-height:0}
+.tile{position:relative;overflow:hidden;display:block;min-height:0}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.tile:hover img{transform:scale(1.05)}
+.tile span{position:absolute;left:0;right:0;bottom:0;height:91px;background:rgba(43,88,118,.7);color:#FEFFFA;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:500;font-size:30px;line-height:38px;text-transform:uppercase;padding:0 10px}
+.sector-right .bottom .tile span{font-size:25px;line-height:28px}
+
+/* ---------- what we offer: nền 1270×818 ---------- */
+.offer-band{margin-top:74px;background:linear-gradient(90deg,#FFC69D 0%,#ECC0A7 20%,#D8C6B0 30%,#9DE2DF 50%,#98CAC7 70%,#97C1C0 80%,#96ABAE 100%)}
+.offer{height:818px;padding-top:60px}
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);row-gap:140px;max-width:1196px;margin:80px auto 0;text-align:center}
+.offer-grid > div{display:flex;flex-direction:column;align-items:center;height:172px}
+.offer-grid img{width:74px;height:74px;margin-bottom:26px}
+.offer-grid img.lg{width:84px;height:84px;margin-bottom:30px}
+.offer-grid h3{font-size:20px;font-weight:600;line-height:25px;color:var(--ink);text-transform:uppercase}
+.offer-grid p{font-size:18px;font-weight:200;line-height:21px;max-width:330px;margin-top:6px;text-transform:capitalize}
+
+/* ---------- who can apply / requirements: 2 ô 550×500, cách 28 ---------- */
+.eligibility{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1128px;margin:57px auto 0}
+.card{min-height:500px;padding:40px 0 30px;position:relative}
+.card.who{background:rgba(231,190,167,.4)}
+.card.req{background:rgba(152,205,204,.4)}
+.card h2{font-size:30px;font-weight:700;line-height:38px;text-transform:uppercase;text-align:center}
+.card.who h2{color:#A75010}.card.req h2{color:var(--navy)}
+.card .sub{text-align:center;font-size:18px;font-weight:300;line-height:23px;margin-top:6px;text-transform:capitalize}
+.card ul{list-style:none}
+.card li{display:flex;align-items:center;font-weight:600;font-size:20px;line-height:25px;color:var(--ink);text-transform:uppercase}
+.card li img{width:53px;height:53px;flex:none}
+.card.who ul{margin:41px 0 0 53px;display:grid;gap:13px}
+.card.who li img{margin-right:25px}
+.card.req ul{margin:48px 0 0 32px;display:grid;gap:30px}
+.card.req li img{margin-right:20px}
+.card .note{font-size:18px;line-height:23px;max-width:443px}
+.card.who .note{font-weight:100;margin:34px 0 0 52px}
+.card.req .note{font-weight:300;margin:40px 0 0 53px}
+.card.req .note b{font-weight:700}
+
+/* ---------- how to apply: 3 thẻ 363×340, khe 51 ---------- */
+.apply{padding-top:97px;text-align:center}
+.forms{display:grid;grid-template-columns:363fr 51fr 363fr 51fr 363fr;max-width:1191px;margin:60px auto 0;text-align:left}
+.form-card{border:2px solid #093457;border-radius:12px;min-height:340px;background:#fff}
+.form-card header{height:68px;padding:23px 15px 0;border-bottom:2px solid var(--navy);font-weight:600;font-size:20px;line-height:25px;color:var(--ink);text-transform:uppercase;white-space:nowrap}
+.step{display:flex;gap:16px;padding:37px 16px 0 26px}
+.step + .step{padding-top:39px}
+.step img{width:50px;height:50px;flex:none}
+.step h4{font-size:20px;font-weight:600;line-height:25px;color:var(--ink);text-transform:uppercase}
+.step p{font-size:18px;font-weight:100;line-height:23px;margin-top:7px}
+.forms .arrow{display:flex;justify-content:center;padding-top:167px}
+.forms .arrow img{width:36px;height:36px}
+.apply .btn{margin-top:63px;width:336px;height:67px}
+
+/* ---------- one trip, two fairs ---------- */
+.trip{padding-top:141px}
+.trip .h2{margin-left:71px}
+.trip-banner{position:relative;margin-top:60px;aspect-ratio:1270/412;background:url(assets/img/one-trip-two-fairs.jpg) center/100% 100% no-repeat;color:#fff;container-type:inline-size}
+.fair-link{position:absolute;inset:0}
+.fair-link.hawa{clip-path:polygon(0 0,53.5% 0,47.2% 100%,0 100%)}
+.fair-link.qfair{clip-path:polygon(54.3% 0,100% 0,100% 100%,48% 100%)}
+.fair-info{position:absolute;top:61.2%;pointer-events:none}
+.fair-info.hawa{left:2.756cqw}.fair-info.qfair{left:56.46cqw}
+.fair-info h3{font-size:3.15cqw;font-weight:700;line-height:1.27;text-transform:uppercase}
+.fair-info .city{font-size:1.575cqw;font-weight:600;line-height:1.25;text-transform:uppercase}
+.fair-info .date{font-size:1.575cqw;font-weight:400;line-height:1.25;margin-top:1.18cqw}
+.pill{position:absolute;top:78.2%;width:15.35cqw;height:3.31cqw;display:flex;align-items:center;justify-content:center;font-size:1.575cqw;font-weight:600;border:1px solid #fff;border-radius:23px;background:rgba(255,255,255,.2);transition:background .2s}
+.pill.hawa{left:25.67cqw}.pill.qfair{left:80.63cqw}
+.pill:hover,.fair-link.hawa:hover ~ .pill.hawa,.fair-link.qfair:hover ~ .pill.qfair{background:rgba(255,255,255,.4)}
+.trip-mobile{display:none;grid-template-columns:1fr 1fr;gap:12px;padding:18px 24px 0}
+.trip-mobile a{border:1.5px solid var(--navy);border-radius:10px;padding:12px 14px;color:var(--navy)}
+.trip-mobile b{display:block;font-size:18px;text-transform:uppercase}
+.trip-mobile span{font-size:13px;color:#5B6570}
+
+/* ---------- highlights: thẻ 282×316, bo 8, khe 14 ---------- */
+.highlights{padding:130px 0 62px;overflow:hidden}
+.highlights .h2{margin-left:71px}
+.year{text-align:center;font-size:35px;font-weight:700;line-height:44px;color:#000;margin:22px 0 14px}
+.year.y2025{margin-top:62px}
+.marquee{overflow:hidden}
+.track{display:flex;gap:14px;width:max-content;padding-left:35px;animation:scroll-left 80s linear infinite}
+.track.rtl{animation-name:scroll-right}
+.marquee:hover .track{animation-play-state:paused}
+.track img{width:282px;height:316px;object-fit:cover;border-radius:8px;flex:none}
+@keyframes scroll-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes scroll-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+
+/* ---------- footer ---------- */
+footer.site{background:var(--teal);color:#fff;font-size:15px}
+footer.site .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding:26px 24px 70px}
+footer.site h4{font-size:24px;font-weight:700;text-transform:uppercase;margin:0 0 12px;letter-spacing:.02em}
+footer.site ul{padding-left:20px;display:grid;gap:10px;margin-top:14px}
+footer.site .links a{text-decoration:underline}
+footer.site .phones span{display:block;padding-left:54px}
+footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px 0}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.track{animation:none}}
+
+/* ---------- màn nhỏ hơn 1270 ---------- */
+@media (max-width:1180px){
+  nav.main,.search,.btn-reg-top{display:none}
+  .menu-btn{display:block}
+  nav.main.open{display:flex;flex-direction:column;position:absolute;top:74px;left:0;right:0;background:#fff;padding:16px 24px;box-shadow:0 10px 20px rgba(0,0,0,.08)}
+  .ticket,.sector-grid,.eligibility,.forms,.stats{margin-left:24px;margin-right:24px}
+  .covers{gap:24px}
+  .forms{grid-template-columns:1fr;gap:10px;max-width:520px;margin-left:auto;margin-right:auto}
+  .forms .arrow{transform:rotate(90deg);padding-top:0;align-items:center}
+  .offer{height:auto;padding-bottom:90px}
+  .offer-grid{padding:0 24px}
+  .card .note{max-width:none;margin-right:40px!important}
+}
+@media (max-width:900px){
+  .h2{font-size:30px;line-height:38px}
+  .countdown{gap:16px}
+  .cd-unit{width:auto}
+  .cd-digit{width:42px;height:60px;font-size:40px}
+  .cd-label{font-size:18px;margin-top:8px}
+  .ticket{grid-template-columns:1fr}
+  .ticket .notch{display:none}
+  .ticket .r::before{left:30px;right:30px;top:-1px;bottom:auto;border-left:0;border-top:2px dotted #fff}
+  .ticket .l{padding:36px 28px}
+  .ticket .r{padding:40px 20px}
+  .slots{height:auto;padding-bottom:28px}
+  .slots b{font-size:76px;line-height:1;width:auto}
+  .slots span{font-size:28px;line-height:1.05;margin-top:6px}
+  .covers{gap:12px;justify-content:space-between}
+  .covers div,.covers div:last-child{width:auto;flex:1;font-size:16px;line-height:21px}
+  .about{padding-top:80px}
+  .stats{flex-direction:column;align-items:center;gap:34px}
+  .sectors{padding-top:90px}
+  .sector-grid{grid-template-columns:1fr;aspect-ratio:auto;margin-top:48px}
+  .sector-grid > .tile{aspect-ratio:559/600}
+  .sector-right .top{aspect-ratio:563/373}
+  .sector-right .bottom .tile{aspect-ratio:277/373}
+  .tile span{height:72px;font-size:22px;line-height:28px}
+  .sector-right .bottom .tile span{font-size:17px;line-height:21px}
+  .offer-grid{grid-template-columns:1fr 1fr;row-gap:50px;margin-top:50px}
+  .offer-grid > div{height:auto}
+  .eligibility{grid-template-columns:1fr}
+  .card{min-height:0;padding:36px 0}
+  .card.who ul,.card.req ul{margin-left:28px}
+  .card .note{margin-left:28px!important;margin-right:28px!important}
+  .card li{font-size:17px}
+  .apply{padding-top:80px}
+  .trip{padding-top:90px}
+  .trip .h2,.highlights .h2{margin-left:24px}
+  .highlights{padding-top:90px}
+  .track img{width:220px;height:247px}
+  footer.site .cols{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .topbar .wrap{flex-direction:column;align-items:flex-start;line-height:18px;padding-top:4px;padding-bottom:4px}
+  .topbar .lang{position:static}
+  .hero{aspect-ratio:auto;background:none;display:flex;flex-direction:column}
+  .hero h1{position:static;font-size:38px;padding:28px 20px 18px}
+  .hero h1::after{width:80px;height:5px;margin-top:14px}
+  .hero-pic{position:relative;inset:auto;order:2;aspect-ratio:1270/738;background:url(assets/img/hero.jpg) center/100% 100% no-repeat}
+  .hero .btn-hero{position:static;order:1;align-self:flex-start;margin:0 20px 22px;width:auto;height:auto;padding:12px 22px;font-size:17px;border-radius:12px;white-space:nowrap}
+  .countdown{padding-top:8px}
+  .cd-digit{width:34px;height:48px;font-size:32px}
+  .cd-label{font-size:15px}
+  .covers{flex-direction:column;align-items:center;gap:24px}
+  .offer-grid{grid-template-columns:1fr}
+  .forms{margin-left:16px;margin-right:16px}
+  .form-card header{white-space:normal;font-size:18px}
+  .trip-banner .fair-info,.trip-banner .pill{display:none}
+  .trip-mobile{display:grid}
+  .apply .btn{width:auto;padding:0 48px}
+}
+</style>
+</head>
+<body>
+
+<!-- =========================================================
+     CHỈNH Ở ĐÂY (edit here) — xem cuối file, mục CONFIG
+     ========================================================= -->
+
+<div class="topbar"><div class="wrap">
+  <span>05 – 08/03/2027 · Quảng trường Nguyễn Tất Thành, Quy Nhơn, Gia Lai</span>
+  <span class="lang"><a href="#">EN</a><a href="#">VI</a></span>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="https://www.qfair.com.vn/"><img src="assets/img/logo.png" alt="Quy Nhon Outdoor Lifestyle Fair"></a>
+  <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+  <nav class="main">
+    <a href="#" class="active">Trang chủ</a>
+    <a href="#">Giới thiệu</a>
+    <a href="#" class="dd">Nhà trưng bày</a>
+    <a href="#" class="dd">Nhà mua hàng</a>
+    <a href="#">Khách tham quan</a>
+    <a href="#" class="dd">Tin tức</a>
+    <a href="#">Liên hệ</a>
+  </nav>
+  <a class="search" href="#" aria-label="Search"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"/></svg></a>
+  <a class="btn-reg-top" href="#" data-register>Đăng ký</a>
+</div></header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-pic"><svg class="hero-map" viewBox="0 0 1270 738" preserveAspectRatio="none" aria-label="Hoàng Sa và Trường Sa (Việt Nam)" role="img">
+      <defs><filter id="isl" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#0b3d66" flood-opacity=".35"/></filter></defs>
+      <g fill="#EEF6FE" filter="url(#isl)">
+        <!-- Hoàng Sa -->
+        <ellipse cx="1062" cy="205" rx="7" ry="4.5" transform="rotate(-20 1062 205)"/>
+        <ellipse cx="1078" cy="197" rx="5" ry="3.5"/>
+        <ellipse cx="1090" cy="209" rx="6" ry="4" transform="rotate(15 1090 209)"/>
+        <ellipse cx="1072" cy="216" rx="4" ry="3"/>
+        <circle cx="1100" cy="198" r="3"/>
+        <!-- Trường Sa -->
+        <ellipse cx="1130" cy="452" rx="6" ry="4" transform="rotate(-25 1130 452)"/>
+        <circle cx="1146" cy="446" r="3.4"/>
+        <ellipse cx="1160" cy="462" rx="5.5" ry="3.6"/>
+        <circle cx="1140" cy="468" r="3"/>
+        <ellipse cx="1174" cy="476" rx="4.5" ry="3" transform="rotate(20 1174 476)"/>
+        <circle cx="1154" cy="485" r="2.8"/>
+        <circle cx="1188" cy="458" r="2.6"/>
+      </g>
+    </svg></div>
+  <h1><span class="l1">Quy Nhon</span><span class="l2">International Outdoor Fair</span></h1>
+  <a class="btn btn-hero" href="#" data-register>Register as a Hosted Buyers</a>
+</section>
+
+<!-- COUNTDOWN -->
+<div class="countdown" id="countdown" aria-live="off">
+  <div class="cd-unit"><div class="cd-digits" data-unit="d"></div><div class="cd-label">Days</div></div>
+  <div class="cd-unit"><div class="cd-digits" data-unit="h"></div><div class="cd-label">Hours</div></div>
+  <div class="cd-unit"><div class="cd-digits" data-unit="m"></div><div class="cd-label">Minutes</div></div>
+  <div class="cd-unit"><div class="cd-digits" data-unit="s"></div><div class="cd-label">Seconds</div></div>
+</div>
+
+<!-- 100 HOSTED BUYERS SLOTS -->
+<div class="ticket reveal">
+  <i class="notch t"></i><i class="notch b"></i>
+  <div class="l">
+    <div class="slots"><b>100</b><span>Hosted<br>buyers slots</span></div>
+    <div class="covers">
+      <div><img src="assets/icons/card-booth.png" alt="">Booth rental, design &amp; build</div>
+      <div><img src="assets/icons/card-shipping.png" alt="">Exhibit shipping</div>
+      <div><img src="assets/icons/card-travel.png" alt="">Travel, meals &amp; accommodation</div>
+    </div>
+  </div>
+  <div class="r">
+    <div class="sup">Support up to</div>
+    <div class="amt">50m</div>
+    <div class="vnd">VND</div>
+    <a class="btn btn-blue" href="#" data-register>Register now</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about page" id="about">
+  <h2 class="h2 center reveal">About Q-Fair 2027</h2>
+  <p class="lead reveal">Q-FAIR is Vietnam's sourcing fair dedicated to outdoor products, held in Quy Nhon, close to the country's wood-processing heartland. From outdoor furniture and garden to resort and hospitality, handicrafts, and sports and recreation, buyers meet manufacturers face to face and visit the factories behind the products.</p>
+  <div class="stats">
+    <!-- data-target = số thật khi công bố; data-suffix = ký tự theo sau -->
+    <div class="stat reveal"><div class="num" data-target="300" data-suffix="+">0</div><h3>Exhibitors</h3><p>Vietnamese manufacturers</p></div>
+    <div class="stat reveal"><div class="num" data-target="600" data-suffix="+">0</div><h3>Booths</h3><p>Across 5 halls, ~15,000 m²</p></div>
+    <div class="stat reveal"><div class="num" data-target="30" data-suffix="+">0</div><h3>Countries</h3><p>Buyers expected from</p></div>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section class="sectors page">
+  <h2 class="h2 center reveal">Vietnam's leading sourcing fair for outdoor products</h2>
+  <div class="sector-grid reveal">
+    <a class="tile big" href="#"><img src="assets/img/sector-furniture-garden.jpg" alt="Outdoor furniture and garden"><span>Outdoor Furniture &amp; Garden</span></a>
+    <div class="sector-right">
+      <a class="tile top" href="#"><img src="assets/img/sector-resort-hospitality.jpg" alt="Resort and hospitality"><span>Resort &amp; Hospitality</span></a>
+      <div class="bottom">
+        <a class="tile" href="#"><img src="assets/img/sector-sports-recreation.jpg" alt="Outdoor sports and recreation"><span>Outdoor Sports<br>&amp; Recreation</span></a>
+        <a class="tile" href="#"><img src="assets/img/sector-handicrafts.jpg" alt="Outdoor handicrafts"><span>Outdoor<br>Handicrafts</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE OFFER -->
+<div class="offer-band"><section class="offer page" id="benefits">
+  <h2 class="h2 center reveal">What we offer?</h2>
+  <div class="offer-grid">
+    <div class="reveal"><img class="lg" src="assets/icons/offer-flight.png" alt=""><h3>Economy return flight</h3><p>Ho Chi Minh City ⇄ Quy Nhon</p></div>
+    <div class="reveal"><img class="lg" src="assets/icons/offer-hotel.png" alt=""><h3>2 nights at 4–5 star hotel</h3><p>With breakfast (2 nights in Quy Nhon)</p></div>
+    <div class="reveal"><img src="assets/icons/offer-transfer.png" alt=""><h3>Airport pickup &amp; transfers</h3><p>From Phu Cat Airport to hotel, factory and Q-Fair.</p></div>
+    <div class="reveal"><img src="assets/icons/offer-factory.png" alt=""><h3>Guided factory visit</h3><p>See production, quality and new collections first-hand</p></div>
+    <div class="reveal"><img src="assets/icons/offer-meetings.png" alt=""><h3>5+ pre-arranged meetings</h3><p>With matched exhibitors, confirmed by 20 Feb</p></div>
+    <div class="reveal"><img src="assets/icons/offer-gift.png" alt=""><h3>Welcome dinner &amp; gift</h3><p>Dinner for 5 March arrivals, plus a Q-FAIR gift</p></div>
+  </div>
+</section></div>
+
+<!-- WHO CAN APPLY / REQUIREMENTS -->
+<div class="page"><div class="eligibility">
+  <div class="card who reveal">
+    <h2>Who can apply</h2>
+    <p class="sub">Applicants must meet all of the following criteria:</p>
+    <ul>
+      <li><img src="assets/icons/who-wood.png" alt="">Wood &amp; outdoor living buyers</li>
+      <li><img src="assets/icons/who-international.png" alt="">International buyers</li>
+      <li><img src="assets/icons/who-decision.png" alt="">Purchasing decision makers</li>
+    </ul>
+    <p class="note">Each application is reviewed and approved by the Organiser based on your business profile and sourcing needs. We may ask for more information where needed.</p>
+  </div>
+  <div class="card req reveal">
+    <h2>Requirements</h2>
+    <ul>
+      <li><img src="assets/icons/req-meetings.png" alt="">Confirm 5 meetings by 20 Feb 2027.</li>
+      <li><img src="assets/icons/req-forms.png" alt="">Complete all 3 forms on time.</li>
+      <li><img src="assets/icons/req-programme.png" alt="">Join the full Quy Nhon programme.</li>
+    </ul>
+    <p class="note"><b>Not covered:</b> international flights to Vietnam, visa fees, travel insurance, extra nights, accompanying persons and personal expenses.</p>
+  </div>
+</div></div>
+
+<!-- HOW TO APPLY -->
+<section class="apply page" id="how-to-apply">
+  <h2 class="h2 center reveal">How to apply</h2>
+  <div class="forms reveal">
+    <div class="form-card">
+      <header>Form 1 · Application</header>
+      <div class="step"><img src="assets/icons/step1-apply.png" alt=""><div><h4>Step 1: Apply</h4><p>Send the application form</p></div></div>
+      <div class="step"><img src="assets/icons/step2-approved.png" alt=""><div><h4>Step 2: Get approved</h4><p>Receive the matchmaking &amp; visa form</p></div></div>
+    </div>
+    <div class="arrow"><img src="assets/icons/arrow.png" alt=""></div>
+    <div class="form-card">
+      <header>Form 2 · Matchmaking &amp; visa</header>
+      <div class="step"><img src="assets/icons/step3-book.png" alt=""><div><h4>Step 3: Book meetings</h4><p>Pick from 8–10 suggested exhibitors</p></div></div>
+      <div class="step"><img src="assets/icons/step4-confirm.png" alt=""><div><h4>Step 4: Confirm 5 meetings</h4><p>Then send the visit form</p></div></div>
+    </div>
+    <div class="arrow"><img src="assets/icons/arrow.png" alt=""></div>
+    <div class="form-card">
+      <header>Form 3 · Visit details</header>
+      <div class="step"><img src="assets/icons/step5-final.png" alt=""><div><h4>Step 5: Final list</h4><p>Hosted places confirmed</p></div></div>
+      <div class="step"><img src="assets/icons/step6-travel.png" alt=""><div><h4>Step 6: Travel guide</h4><p>E-ticket, hotel &amp; meeting schedule</p></div></div>
+    </div>
+  </div>
+  <a class="btn btn-blue reveal" href="#" data-register>Register now</a>
+</section>
+
+<!-- ONE TRIP, TWO FAIRS -->
+<section class="trip page" id="one-trip">
+  <h2 class="h2 left reveal">One trip, two fairs</h2>
+  <div class="trip-banner reveal">
+    <a class="fair-link hawa" href="https://www.hawaexpo.com/" target="_blank" rel="noopener" aria-label="HawaExpo website"></a>
+    <a class="fair-link qfair" href="https://www.qfair.com.vn/" target="_blank" rel="noopener" aria-label="Q-FAIR website"></a>
+    <div class="fair-info hawa"><h3>Hawa Expo</h3><div class="city">Ho Chi Minh City</div><div class="date">03-06 Mar 2027</div></div>
+    <a class="pill hawa" href="https://www.hawaexpo.com/" target="_blank" rel="noopener">Visit website</a>
+    <div class="fair-info qfair"><h3>Q-Fair</h3><div class="city">Quy Nhon</div><div class="date">05-08 Mar 2027</div></div>
+    <a class="pill qfair" href="https://www.qfair.com.vn/" target="_blank" rel="noopener">Visit website</a>
+  </div>
+  <div class="trip-mobile">
+    <a href="https://www.hawaexpo.com/" target="_blank" rel="noopener"><b>HawaExpo ↗</b><span>Ho Chi Minh City · 03–06 Mar 2027</span></a>
+    <a href="https://www.qfair.com.vn/" target="_blank" rel="noopener"><b>Q-FAIR ↗</b><span>Quy Nhon · 05–08 Mar 2027</span></a>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights page" id="highlights">
+  <h2 class="h2 left reveal">Highlights from past editions</h2>
+  <div class="year">2024</div>
+  <div class="marquee"><div class="track" data-dir="left">
+<img src="assets/img/2024/060a0568.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/060a0608.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/060a0611.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/060a0621.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/060a0635.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/060a0673.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/imgl0942.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/imgl1048.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/imgl1061.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/imgl1253.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/imgl1342.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/imgl1364.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/imgl1370.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/imgl1407.jpg" alt="Q-FAIR 2024 highlight">
+<img src="assets/img/2024/imgl1476.jpg" alt="Q-FAIR 2024 highlight">
+  </div></div>
+  <div class="year y2025">2025</div>
+  <div class="marquee"><div class="track rtl" data-dir="right">
+<img src="assets/img/2025/rex06024.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex06260.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex06269.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex06279.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex06288.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex06499.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex06612.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex06618.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex06669.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex07306.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex07473.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex07505.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex07519.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex07633.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex07712.jpg" alt="Q-FAIR 2025 highlight">
+<img src="assets/img/2025/rex07724.jpg" alt="Q-FAIR 2025 highlight">
+  </div></div>
+</section>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <h4>Q-FAIR 2027</h4>
+      <p>- Hội chợ quốc tế phong cách ngoại thất Quy Nhơn.</p>
+      <ul>
+        <li>Đơn vị tổ chức: Công ty Cổ phần Hội chợ Ngành Gỗ Việt Nam (Viforest Fair).</li>
+        <li>Địa chỉ: 29 Đường số 5, KĐT Vạn Phúc, Hiệp Bình, TP.HCM.</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Liên hệ</h4>
+      <ul>
+        <li class="phones">Hotline: 0913 923 027 (Mr. John)<span>0907 515 304 (Ms. Tracy)</span><span>0773 539 500 (Ms. Jullie)</span></li>
+        <li>Website: <a href="https://www.qfair.com.vn/">https://www.qfair.com.vn/</a></li>
+        <li><a href="https://www.facebook.com/viforestfair.vn">https://www.facebook.com/viforestfair.vn</a></li>
+        <li>Email: <a href="mailto:sales@viforestfair.vn">sales@viforestfair.vn</a></li>
+      </ul>
+    </div>
+    <div class="links">
+      <h4>Thông tin Q-FAIR 2027</h4>
+      <ul>
+        <li><a href="#">Mặt bằng bố trí gian hàng</a></li>
+        <li><a href="#">Brochure (VI)</a></li>
+        <li><a href="#">Brochure (EN)</a> , <a href="#">Brochure (CHN)</a></li>
+      </ul>
+      <h4 style="margin-top:18px">Hội chợ liên kết</h4>
+      <ul><li><a href="https://www.hawaexpo.com/" target="_blank" rel="noopener">HawaExpo</a></li></ul>
+    </div>
+  </div>
+  <div class="bottom"><div class="wrap">©2026 Viforest Fair</div></div>
+</footer>
+
+<script>
+/* ======================= CONFIG ======================= */
+const CONFIG = {
+  // Link form đăng ký (dán link form vào đây, mọi nút Register sẽ dẫn tới)
+  REGISTER_URL: "#how-to-apply",
+  // Thời điểm khai mạc Q-FAIR (giờ Việt Nam)
+  EVENT_START: "2027-03-05T08:00:00+07:00"
+};
+/* ====================================================== */
+
+document.querySelectorAll('[data-register]').forEach(a => {
+  a.href = CONFIG.REGISTER_URL;
+  if (/^https?:/.test(CONFIG.REGISTER_URL)) { a.target = "_blank"; a.rel = "noopener"; }
+});
+
+/* Countdown */
+(function(){
+  const end = new Date(CONFIG.EVENT_START).getTime();
+  const boxes = {};
+  document.querySelectorAll('.cd-digits').forEach(el => boxes[el.dataset.unit] = el);
+  const card = c => `<span class="cd-digit" data-v="${c}"><span class="hf top"><b>${c}</b></span><span class="hf bot"><b>${c}</b></span><span class="hf flap top"><b>${c}</b></span><span class="hf flap bot"><b>${c}</b></span></span>`;
+  function paint(el, str){
+    if (el.children.length !== str.length){ el.innerHTML = [...str].map(card).join(''); return; }
+    [...str].forEach((c,i)=>{
+      const d = el.children[i], old = d.dataset.v;
+      if (old === c) return;
+      const [top, bot, fTop, fBot] = d.children;
+      top.firstChild.textContent = c;      // nửa trên tĩnh: số mới (lộ ra khi nắp gập xuống)
+      bot.firstChild.textContent = old;    // nửa dưới tĩnh: số cũ (bị nắp mới che dần)
+      fTop.firstChild.textContent = old;   // nắp trên: số cũ, gập xuống
+      fBot.firstChild.textContent = c;     // nắp dưới: số mới, mở ra
+      d.dataset.v = c;
+      d.classList.remove('go'); void d.offsetWidth; d.classList.add('go');
+      clearTimeout(d._t); d._t = setTimeout(()=>{ bot.firstChild.textContent = c; }, 620);
+    });
+  }
+  function tick(){
+    let t = Math.max(0, end - Date.now());
+    const d = Math.floor(t/864e5); t%=864e5;
+    const h = Math.floor(t/36e5); t%=36e5;
+    const m = Math.floor(t/6e4); const s = Math.floor((t%6e4)/1e3);
+    paint(boxes.d, String(d).padStart(2,'0')); paint(boxes.h, String(h).padStart(2,'0'));
+    paint(boxes.m, String(m).padStart(2,'0')); paint(boxes.s, String(s).padStart(2,'0'));
+  }
+  tick(); setInterval(tick, 1000);
+})();
+
+/* Reveal + count-up on scroll */
+(function(){
+  const countUp = el => {
+    const target = +el.dataset.target, suf = el.dataset.suffix || '', dur = 800, t0 = performance.now();
+    const step = now => { const p = Math.min(1,(now-t0)/dur), e = 1-Math.pow(1-p,3);
+      el.textContent = Math.round(target*e).toLocaleString('en-US') + (p===1?suf:''); if (p<1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in');
+    const n = e.target.querySelector('.num[data-target]'); if (n && !n.dataset.done){ n.dataset.done = 1; countUp(n); }
+    io.unobserve(e.target);
+  }), {threshold:.2});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
+
+/* Marquee: nhân đôi ảnh để chạy vòng liền mạch */
+document.querySelectorAll('.track').forEach(t => { t.innerHTML += t.innerHTML; });
+</script>
+</body>
+</html>
