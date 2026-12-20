@@ -83,11 +83,11 @@ nav.main .dd::after{content:"";display:inline-block;width:6px;height:6px;border:
 .cd-label{font-weight:700;font-size:25px;line-height:32px;margin-top:13px}
 
 /* ---------- vé 100 suất: thiết kế dạng boarding pass, 1103 rộng, phần trái 764, phải 339 ---------- */
-.ticket{display:grid;grid-template-columns:764fr 339fr;max-width:1103px;min-height:444px;margin:61px auto 0;border-radius:12px;overflow:hidden;position:relative}
+.ticket{display:grid;grid-template-columns:339fr 764fr;max-width:1103px;min-height:444px;margin:61px auto 0;border-radius:12px;overflow:hidden;position:relative}
 .ticket .l{background:#2C5877;color:#fff;padding:34px 44px 34px 48px;position:relative}
-.ticket .r{background:#F37A20;text-align:center;padding:34px 24px 30px;display:flex;flex-direction:column;align-items:center;position:relative}
-.ticket .r::before{content:"";position:absolute;left:-1px;top:30px;bottom:30px;border-left:2px dotted #fff}
-.ticket .notch{position:absolute;left:calc(764/1103*100% - 21px);width:42px;height:42px;border-radius:50%;background:#fff;z-index:2}
+.ticket .r{order:-1;background:#F37A20;text-align:center;padding:34px 24px 30px;display:flex;flex-direction:column;align-items:center;position:relative}
+.ticket .r::before{content:"";position:absolute;right:-1px;top:30px;bottom:30px;border-left:2px dotted #fff}
+.ticket .notch{position:absolute;left:calc(339/1103*100% - 21px);width:42px;height:42px;border-radius:50%;background:#fff;z-index:2}
 .ticket .notch.t{top:-21px}.ticket .notch.b{bottom:-21px}
 .bp-title{font-size:30px;font-weight:700;line-height:36px;margin-top:6px}
 .route{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;margin-top:20px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.35)}
@@ -245,6 +245,7 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   .cd-label{font-size:18px;margin-top:8px}
   .ticket{grid-template-columns:1fr}
   .ticket .notch{display:none}
+  .ticket .r{order:0}
   .ticket .r::before{left:30px;right:30px;top:-1px;bottom:auto;border-left:0;border-top:2px dotted #fff}
   .ticket .l{padding:30px 24px}
   .ticket .r{padding:34px 20px}
@@ -447,7 +448,7 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
     <p class="sub">Three simple steps to your hosted place</p>
     <ul>
       <li><img src="req-apply.png" alt=""><div><b>1. Apply</b><span>Share your company details with us.</span></div></li>
-      <li><img src="req-meetings.png" alt=""><div><b>2. Plan your meetings</b><span>Meet at least 5 exhibitors at Q-Fair, confirmed by 20 Feb 2027.</span></div></li>
+      <li><img src="req-meetings.png" alt=""><div><b>2. Plan your meetings</b><span>Schedule at least 5 exhibitor meetings at Q-Fair, confirmed by 20 Feb 2027.</span></div></li>
       <li><img src="req-forms.png" alt=""><div><b>3. Confirm your visit</b><span>Fully complete the information forms.</span></div></li>
     </ul>
     <p class="note"><b>Not covered:</b> international flights to Vietnam, visa fees, travel insurance, extra nights, accompanying persons and personal expenses.</p>
@@ -467,7 +468,7 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
     <div class="form-card">
       <header>Step 2 · Plan your meetings</header>
       <div class="step"><img src="step3-book.png" alt=""><div><h4>Book meetings</h4><p>Pick from 8-10 suggested exhibitors</p></div></div>
-      <div class="step"><img src="step4-confirm.png" alt=""><div><h4>Meet 5 exhibitors</h4><p>At least 5 meetings at Q-Fair, confirmed by 20 Feb 2027</p></div></div>
+      <div class="step"><img src="step4-confirm.png" alt=""><div><h4>Schedule at least 5 exhibitor meetings</h4><p>Meetings at Q-Fair, confirmed by 20 Feb 2027</p></div></div>
     </div>
     <div class="arrow"><img src="arrow.png" alt=""></div>
     <div class="form-card">
