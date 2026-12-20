@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hosted Buyer Programme | Q-FAIR 2027 – Quy Nhon International Outdoor Fair</title>
-<meta name="description" content="Join the Q-FAIR 2027 Hosted Buyer Programme in Quy Nhon, Vietnam, 5–8 March 2027. Return flight, hotel, transfers, factory visit and 5+ pre-arranged meetings.">
+<title>Hosted Buyer Programme | Q-FAIR 2027 · Quy Nhon International Outdoor Lifestyle Fair</title>
+<meta name="description" content="Join the Q-FAIR 2027 Hosted Buyer Programme in Quy Nhon, Vietnam, 5–8 March 2027. Return flight, hotel, transfers, factory tour and pre-arranged meetings with exhibitors.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;200;300;400;500;600;700;800&family=Mulish:wght@400;800&display=swap" rel="stylesheet">
@@ -56,7 +56,7 @@ nav.main .dd::after{content:"";display:inline-block;width:6px;height:6px;border:
 .hero-map{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero h1{position:absolute;left:7.638cqw;top:5.748cqw;font-weight:800;font-size:5.906cqw;line-height:1.27}
 .hero h1 .l1{display:block;color:var(--navy);text-transform:uppercase}
-.hero h1 .l2{display:block;color:var(--green);line-height:1.07;width:6.7em;margin-top:-.2em}
+.hero h1 .l2{display:block;color:var(--green);line-height:1.1;font-size:.78em;width:11.5em;margin-top:-.1em}
 .hero h1::after{content:"";display:block;width:11.18cqw;height:.551cqw;background:var(--green);margin-top:1.4cqw}
 .hero .btn-hero{position:absolute;left:7.638cqw;top:36.85cqw;width:31.26cqw;height:4.96cqw;border-radius:1.34cqw;background:var(--orange);color:#000;font-weight:600;font-size:1.969cqw;box-shadow:0 .55cqw .31cqw rgba(255,255,255,.2)}
 
@@ -82,24 +82,37 @@ nav.main .dd::after{content:"";display:inline-block;width:6px;height:6px;border:
 @keyframes flipBot{from{transform:rotateX(90deg);filter:brightness(.8)}to{transform:rotateX(0)}}
 .cd-label{font-weight:700;font-size:25px;line-height:32px;margin-top:13px}
 
-/* ---------- vé 100 suất: 1103×444, phần trái 764, phải 339 ---------- */
+/* ---------- vé 100 suất: thiết kế dạng boarding pass, 1103 rộng, phần trái 764, phải 339 ---------- */
 .ticket{display:grid;grid-template-columns:764fr 339fr;max-width:1103px;min-height:444px;margin:61px auto 0;border-radius:12px;overflow:hidden;position:relative}
-.ticket .l{background:#2C5877;color:#fff;padding:49px 56px 40px 56px;position:relative}
-.ticket .r{background:#F37A20;text-align:center;padding:80px 20px 40px;display:flex;flex-direction:column;align-items:center;position:relative}
+.ticket .l{background:#2C5877;color:#fff;padding:34px 44px 34px 48px;position:relative}
+.ticket .r{background:#F37A20;text-align:center;padding:34px 24px 30px;display:flex;flex-direction:column;align-items:center;position:relative}
 .ticket .r::before{content:"";position:absolute;left:-1px;top:30px;bottom:30px;border-left:2px dotted #fff}
 .ticket .notch{position:absolute;left:calc(764/1103*100% - 21px);width:42px;height:42px;border-radius:50%;background:#fff;z-index:2}
 .ticket .notch.t{top:-21px}.ticket .notch.b{bottom:-21px}
-.slots{display:flex;align-items:flex-start;gap:20px;height:171px;border-bottom:1px solid #fff;max-width:635px}
-.slots b{font-family:'Mulish',sans-serif;font-weight:800;font-size:100px;line-height:126px;color:var(--orange);letter-spacing:-.02em;width:175px}
-.slots span{font-size:40px;font-weight:800;line-height:41px;color:#FEFFFA;text-transform:uppercase;margin-top:23px}
-.covers{display:flex;gap:54px;margin-top:44px}
-.covers div{width:157px;text-align:center;font-size:20px;font-weight:500;line-height:25px}
-.covers div:last-child{width:168px}
-.covers img{width:50px;height:50px;margin:0 auto 11px}
-.ticket .sup{color:var(--blue);font-weight:800;font-size:25px;line-height:32px;text-transform:uppercase}
-.ticket .amt{font-family:'Mulish',sans-serif;font-size:100px;font-weight:800;line-height:126px;margin-top:17px;color:#000;letter-spacing:-.02em;text-transform:uppercase}
-.ticket .vnd{font-size:30px;font-weight:800;line-height:38px;color:#000;margin-top:-19px}
-.ticket .btn{margin-top:42px;width:251px;height:67px}
+.bp-head{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#CFE0EC}
+.bp-head .tag{border:1px solid rgba(255,255,255,.5);border-radius:20px;padding:3px 12px;color:#fff}
+.route{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;margin-top:18px}
+.ap b{display:block;font-family:'Mulish',sans-serif;font-weight:800;font-size:64px;line-height:1;letter-spacing:.02em}
+.ap span{display:block;font-size:14px;font-weight:500;color:#CFE0EC;margin-top:6px;text-transform:uppercase;letter-spacing:.06em}
+.ap.dst{text-align:right}
+.path{position:relative;height:44px;display:flex;align-items:center;justify-content:center}
+.path::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed rgba(255,255,255,.55)}
+.path svg{position:relative;width:38px;height:38px;background:#2C5877;padding:0 6px;box-sizing:content-box;color:var(--orange)}
+.path em{position:absolute;top:calc(50% + 20px);font-style:normal;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#CFE0EC}
+.fields{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:12px;margin-top:24px;padding:14px 0;border-top:1px solid rgba(255,255,255,.35);border-bottom:1px solid rgba(255,255,255,.35)}
+.fields div{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#CFE0EC}
+.fields b{display:block;font-size:17px;font-weight:700;letter-spacing:.03em;color:#fff;margin-top:4px}
+.incl h4{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-top:18px}
+.incl ul{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:14px}
+.incl li{font-size:15px;font-weight:500;line-height:19px;text-align:center}
+.incl li svg{display:block;width:38px;height:38px;margin:0 auto 9px;color:var(--orange)}
+.ticket .sup{color:var(--blue);font-weight:800;font-size:16px;letter-spacing:.14em;line-height:20px;text-transform:uppercase}
+.ticket .amt{font-family:'Mulish',sans-serif;font-size:100px;font-weight:800;line-height:1;margin-top:14px;color:#000;letter-spacing:-.02em}
+.ticket .vnd{font-size:24px;font-weight:800;line-height:28px;color:#000;margin-top:4px;text-transform:uppercase}
+.stub-route{font-size:14px;font-weight:700;letter-spacing:.1em;color:var(--blue);margin-top:14px}
+.barcode{width:210px;height:44px;margin-top:16px;background:repeating-linear-gradient(90deg,#000 0 2px,transparent 2px 4px,#000 4px 5px,transparent 5px 8px,#000 8px 11px,transparent 11px 12px,#000 12px 13px,transparent 13px 16px)}
+.code{font-size:12px;font-weight:600;letter-spacing:.2em;margin-top:6px;color:#000}
+.ticket .btn{margin-top:20px;width:251px;height:60px}
 
 /* ---------- about ---------- */
 .about{padding-top:108px;text-align:center}
@@ -146,11 +159,13 @@ nav.main .dd::after{content:"";display:inline-block;width:6px;height:6px;border:
 .card li img{width:53px;height:53px;flex:none}
 .card.who ul{margin:41px 0 0 53px;display:grid;gap:13px}
 .card.who li img{margin-right:25px}
-.card.req ul{margin:48px 0 0 32px;display:grid;gap:30px}
+.card.req ul{margin:36px 0 0 32px;display:grid;gap:26px}
 .card.req li img{margin-right:20px}
+.card.req li b{display:block;font-weight:600}
+.card.req li span{display:block;font-size:17px;font-weight:300;line-height:22px;text-transform:none;margin-top:4px;max-width:400px}
 .card .note{font-size:18px;line-height:23px;max-width:443px}
 .card.who .note{font-weight:100;margin:34px 0 0 52px}
-.card.req .note{font-weight:300;margin:40px 0 0 53px}
+.card.req .note{font-weight:300;margin:34px 0 0 53px}
 .card.req .note b{font-weight:700}
 
 /* ---------- how to apply: 3 thẻ 363×340, khe 51 ---------- */
@@ -220,7 +235,7 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   .menu-btn{display:block}
   nav.main.open{display:flex;flex-direction:column;position:absolute;top:74px;left:0;right:0;background:#fff;padding:16px 24px;box-shadow:0 10px 20px rgba(0,0,0,.08)}
   .ticket,.sector-grid,.eligibility,.forms,.stats{margin-left:24px;margin-right:24px}
-  .covers{gap:24px}
+  .incl ul{grid-template-columns:repeat(3,1fr);row-gap:20px}
   .forms{grid-template-columns:1fr;gap:10px;max-width:520px;margin-left:auto;margin-right:auto}
   .forms .arrow{transform:rotate(90deg);padding-top:0;align-items:center}
   .offer{height:auto;padding-bottom:90px}
@@ -236,13 +251,11 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   .ticket{grid-template-columns:1fr}
   .ticket .notch{display:none}
   .ticket .r::before{left:30px;right:30px;top:-1px;bottom:auto;border-left:0;border-top:2px dotted #fff}
-  .ticket .l{padding:36px 28px}
-  .ticket .r{padding:40px 20px}
-  .slots{height:auto;padding-bottom:28px}
-  .slots b{font-size:76px;line-height:1;width:auto}
-  .slots span{font-size:28px;line-height:1.05;margin-top:6px}
-  .covers{gap:12px;justify-content:space-between}
-  .covers div,.covers div:last-child{width:auto;flex:1;font-size:16px;line-height:21px}
+  .ticket .l{padding:30px 24px}
+  .ticket .r{padding:34px 20px}
+  .ap b{font-size:46px}
+  .route{gap:14px}
+  .fields{grid-template-columns:repeat(3,auto);row-gap:14px}
   .about{padding-top:80px}
   .stats{flex-direction:column;align-items:center;gap:34px}
   .sectors{padding-top:90px}
@@ -277,7 +290,11 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   .countdown{padding-top:8px}
   .cd-digit{width:34px;height:48px;font-size:32px}
   .cd-label{font-size:15px}
-  .covers{flex-direction:column;align-items:center;gap:24px}
+  .incl ul{grid-template-columns:1fr 1fr}
+  .ap b{font-size:38px}
+  .ap span{font-size:11px}
+  .path em{display:none}
+  .fields{grid-template-columns:1fr 1fr}
   .offer-grid{grid-template-columns:1fr}
   .forms{margin-left:16px;margin-right:16px}
   .form-card header{white-space:normal;font-size:18px}
@@ -290,7 +307,7 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
 <body>
 
 <!-- =========================================================
-     CHỈNH Ở ĐÂY (edit here) — xem cuối file, mục CONFIG
+     CHỈNH Ở ĐÂY (edit here): xem cuối file, mục CONFIG
      ========================================================= -->
 
 <div class="topbar"><div class="wrap">
@@ -299,7 +316,7 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
 </div></div>
 
 <header class="site"><div class="wrap">
-  <a class="logo" href="https://www.qfair.com.vn/"><img src="logo.png" alt="Quy Nhon Outdoor Lifestyle Fair"></a>
+  <a class="logo" href="https://www.qfair.com.vn/"><img src="logo.png" alt="Quy Nhon International Outdoor Lifestyle Fair"></a>
   <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
   <nav class="main">
     <a href="#" class="active">Trang chủ</a>
@@ -335,7 +352,7 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
         <circle cx="1188" cy="458" r="2.6"/>
       </g>
     </svg></div>
-  <h1><span class="l1">Quy Nhon</span><span class="l2">International Outdoor Fair</span></h1>
+  <h1><span class="l1">Quy Nhon</span><span class="l2">International Outdoor Lifestyle Fair</span></h1>
   <a class="btn btn-hero" href="#" data-register>Register as a Hosted Buyers</a>
 </section>
 
@@ -347,21 +364,41 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   <div class="cd-unit"><div class="cd-digits" data-unit="s"></div><div class="cd-label">Seconds</div></div>
 </div>
 
-<!-- 100 HOSTED BUYERS SLOTS -->
-<div class="ticket reveal">
+<!-- 100 HOSTED BUYERS SLOTS: vé máy bay. Mã giả dùng thống nhất: chuyến QF2027, mã đặt chỗ QFHB27, ghế HB 001-100 -->
+<div class="ticket reveal" aria-label="Hosted Buyer boarding pass">
   <i class="notch t"></i><i class="notch b"></i>
   <div class="l">
-    <div class="slots"><b>100</b><span>Hosted<br>buyers slots</span></div>
-    <div class="covers">
-      <div><img src="card-booth.png" alt="">Booth rental, design &amp; build</div>
-      <div><img src="card-shipping.png" alt="">Exhibit shipping</div>
-      <div><img src="card-travel.png" alt="">Travel, meals &amp; accommodation</div>
+    <div class="bp-head"><span>Q-FAIR 2027 · Boarding pass</span><span class="tag">Hosted Buyer</span></div>
+    <div class="route">
+      <div class="ap"><b>SGN</b><span>Ho Chi Minh City</span></div>
+      <div class="path"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg><em>Round trip</em></div>
+      <div class="ap dst"><b>UIH</b><span>Quy Nhon</span></div>
+    </div>
+    <div class="fields">
+      <div>Passenger<b>Hosted Buyer</b></div>
+      <div>Flight<b>QF2027</b></div>
+      <div>Date<b>05-08 MAR 2027</b></div>
+      <div>Seat<b>HB 001-100</b></div>
+      <div>Booking<b>QFHB27</b></div>
+    </div>
+    <div class="incl">
+      <h4>Your pass includes</h4>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Return flight HCMC ⇄ Quy Nhon</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>3 days, 2 nights in Quy Nhon</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/></svg>Factory tour</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>1-on-1 meeting rooms with manufacturers</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M8 7h8"/><path d="M12 3c-1.5 1.2-1.5 6.8 0 8"/><path d="M2 16c1.5 0 1.5 1.5 3.3 1.5S7 16 8.7 16s1.6 1.5 3.3 1.5 1.6-1.5 3.3-1.5 1.6 1.5 3.4 1.5S20.5 16 22 16"/><path d="M2 20.5c1.5 0 1.5 1.5 3.3 1.5S7 20.5 8.7 20.5s1.6 1.5 3.3 1.5 1.6-1.5 3.3-1.5 1.6 1.5 3.4 1.5 1.8-1.5 3.3-1.5"/></svg>Beach sports experience</li>
+      </ul>
     </div>
   </div>
   <div class="r">
-    <div class="sup">Support up to</div>
-    <div class="amt">50m</div>
-    <div class="vnd">VND</div>
+    <div class="sup">Limited to</div>
+    <div class="amt">100</div>
+    <div class="vnd">Hosted buyers slots</div>
+    <div class="stub-route">SGN ⇄ UIH · QF2027</div>
+    <div class="barcode" aria-hidden="true"></div>
+    <div class="code">QFHB27</div>
     <a class="btn btn-blue" href="#" data-register>Register now</a>
   </div>
 </div>
@@ -372,8 +409,8 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   <p class="lead reveal">Q-FAIR is Vietnam's sourcing fair dedicated to outdoor products, held in Quy Nhon, close to the country's wood-processing heartland. From outdoor furniture and garden to resort and hospitality, handicrafts, and sports and recreation, buyers meet manufacturers face to face and visit the factories behind the products.</p>
   <div class="stats">
     <!-- data-target = số thật khi công bố; data-suffix = ký tự theo sau -->
-    <div class="stat reveal"><div class="num" data-target="300" data-suffix="+">0</div><h3>Exhibitors</h3><p>Vietnamese manufacturers</p></div>
-    <div class="stat reveal"><div class="num" data-target="600" data-suffix="+">0</div><h3>Booths</h3><p>Across 5 halls, ~15,000 m²</p></div>
+    <div class="stat reveal"><div class="num" data-target="200" data-suffix="+">0</div><h3>Exhibitors</h3><p>Vietnamese manufacturers</p></div>
+    <div class="stat reveal"><div class="num" data-target="1500" data-suffix="">0</div><h3>Booths</h3><p>Across 5 halls, ~15,000 m²</p></div>
     <div class="stat reveal"><div class="num" data-target="30" data-suffix="+">0</div><h3>Countries</h3><p>Buyers expected from</p></div>
   </div>
 </section>
@@ -397,12 +434,12 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
 <div class="offer-band"><section class="offer page" id="benefits">
   <h2 class="h2 center reveal">What we offer?</h2>
   <div class="offer-grid">
-    <div class="reveal"><img class="lg" src="offer-flight.png" alt=""><h3>Economy return flight</h3><p>Ho Chi Minh City ⇄ Quy Nhon</p></div>
+    <div class="reveal"><img class="lg" src="offer-flight.png" alt=""><h3>Return flight</h3><p>Ho Chi Minh City ⇄ Quy Nhon</p></div>
     <div class="reveal"><img class="lg" src="offer-hotel.png" alt=""><h3>2 nights at 4–5 star hotel</h3><p>With breakfast (2 nights in Quy Nhon)</p></div>
     <div class="reveal"><img src="offer-transfer.png" alt=""><h3>Airport pickup &amp; transfers</h3><p>From Phu Cat Airport to hotel, factory and Q-Fair.</p></div>
-    <div class="reveal"><img src="offer-factory.png" alt=""><h3>Guided factory visit</h3><p>See production, quality and new collections first-hand</p></div>
-    <div class="reveal"><img src="offer-meetings.png" alt=""><h3>5+ pre-arranged meetings</h3><p>With matched exhibitors, confirmed by 20 Feb</p></div>
-    <div class="reveal"><img src="offer-gift.png" alt=""><h3>Welcome dinner &amp; gift</h3><p>Dinner for 5 March arrivals, plus a Q-FAIR gift</p></div>
+    <div class="reveal"><img src="offer-factory.png" alt=""><h3>Factory tour</h3><p>See production, quality and new collections first-hand</p></div>
+    <div class="reveal"><img src="offer-meetings.png" alt=""><h3>Pre-arranged meetings</h3><p>With matched exhibitors, confirmed by 20 Feb</p></div>
+    <div class="reveal"><img src="offer-gift.png" alt=""><h3>Welcome dinner</h3><p>Dinner for 5 March arrivals</p></div>
   </div>
 </section></div>
 
@@ -419,11 +456,12 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
     <p class="note">Each application is reviewed and approved by the Organiser based on your business profile and sourcing needs. We may ask for more information where needed.</p>
   </div>
   <div class="card req reveal">
-    <h2>Requirements</h2>
+    <h2>Your steps</h2>
+    <p class="sub">Three simple steps to your hosted place</p>
     <ul>
-      <li><img src="req-meetings.png" alt="">Confirm 5 meetings by 20 Feb 2027.</li>
-      <li><img src="req-forms.png" alt="">Complete all 3 forms on time.</li>
-      <li><img src="req-programme.png" alt="">Join the full Quy Nhon programme.</li>
+      <li><img src="step1-apply.png" alt=""><div><b>1. Apply</b><span>Share your company details with us.</span></div></li>
+      <li><img src="req-meetings.png" alt=""><div><b>2. Plan your meetings</b><span>Meet at least 5 exhibitors at Q-Fair, confirmed by 20 Feb 2027.</span></div></li>
+      <li><img src="req-forms.png" alt=""><div><b>3. Confirm your visit</b><span>Fully complete the information forms.</span></div></li>
     </ul>
     <p class="note"><b>Not covered:</b> international flights to Vietnam, visa fees, travel insurance, extra nights, accompanying persons and personal expenses.</p>
   </div>
@@ -434,21 +472,21 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   <h2 class="h2 center reveal">How to apply</h2>
   <div class="forms reveal">
     <div class="form-card">
-      <header>Form 1 · Application</header>
-      <div class="step"><img src="step1-apply.png" alt=""><div><h4>Step 1: Apply</h4><p>Send the application form</p></div></div>
-      <div class="step"><img src="step2-approved.png" alt=""><div><h4>Step 2: Get approved</h4><p>Receive the matchmaking &amp; visa form</p></div></div>
+      <header>Step 1 · Apply</header>
+      <div class="step"><img src="step1-apply.png" alt=""><div><h4>Application form</h4><p>Share your company details by 25 Jan 2027</p></div></div>
+      <div class="step"><img src="step2-approved.png" alt=""><div><h4>Sourcing needs</h4><p>Fill in the matchmaking &amp; visa form</p></div></div>
     </div>
     <div class="arrow"><img src="arrow.png" alt=""></div>
     <div class="form-card">
-      <header>Form 2 · Matchmaking &amp; visa</header>
-      <div class="step"><img src="step3-book.png" alt=""><div><h4>Step 3: Book meetings</h4><p>Pick from 8–10 suggested exhibitors</p></div></div>
-      <div class="step"><img src="step4-confirm.png" alt=""><div><h4>Step 4: Confirm 5 meetings</h4><p>Then send the visit form</p></div></div>
+      <header>Step 2 · Plan your meetings</header>
+      <div class="step"><img src="step3-book.png" alt=""><div><h4>Book meetings</h4><p>Pick from 8-10 suggested exhibitors</p></div></div>
+      <div class="step"><img src="step4-confirm.png" alt=""><div><h4>Meet 5 exhibitors</h4><p>At least 5 meetings at Q-Fair, confirmed by 20 Feb 2027</p></div></div>
     </div>
     <div class="arrow"><img src="arrow.png" alt=""></div>
     <div class="form-card">
-      <header>Form 3 · Visit details</header>
-      <div class="step"><img src="step5-final.png" alt=""><div><h4>Step 5: Final list</h4><p>Hosted places confirmed</p></div></div>
-      <div class="step"><img src="step6-travel.png" alt=""><div><h4>Step 6: Travel guide</h4><p>E-ticket, hotel &amp; meeting schedule</p></div></div>
+      <header>Step 3 · Confirm your visit</header>
+      <div class="step"><img src="step5-final.png" alt=""><div><h4>Visit details</h4><p>Fully complete the information forms</p></div></div>
+      <div class="step"><img src="step6-travel.png" alt=""><div><h4>Travel guide</h4><p>E-ticket, hotel &amp; meeting schedule</p></div></div>
     </div>
   </div>
   <a class="btn btn-blue reveal" href="#" data-register>Register now</a>

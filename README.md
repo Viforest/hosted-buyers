@@ -7,7 +7,7 @@ Trang tĩnh (HTML/CSS/JS thuần), mở `index.html` là chạy.
 - `EVENT_START`: thời điểm đếm ngược (mặc định 05/03/2027 08:00 giờ VN).
 
 ## Số liệu thống kê
-Trong mục ABOUT, sửa `data-target="300"` (Exhibitors), `600` (Booths), `30` (Countries) khi có số chính thức.
+Trong mục ABOUT, sửa `data-target="200"` (Exhibitors), `1500` (Booths), `30` (Countries) khi có số chính thức.
 
 ## Ảnh
 - `assets/icons/`: 22 icon lấy trực tiếp từ file Figma (PNG nền trong suốt).
