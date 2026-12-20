@@ -34,6 +34,8 @@ section{scroll-margin-top:80px}
 /* Rê chuột vào nút Register: nền trắng, chữ + viền xanh dương */
 .btn[data-register]:hover,.btn-reg-top:hover{background:#fff!important;color:var(--blue)!important;border-color:var(--blue)!important;box-shadow:none}
 .btn-blue{background:var(--blue);color:#FEFFFA;border-radius:15px}
+/* Nút hero: rê chuột vào thì nền trắng, chữ + viền cam đậm */
+.hero .btn-hero[data-register]:hover{color:#C2560B!important;border-color:#C2560B!important}
 
 /* ---------- top bar + header (98px như ảnh header trong Figma) ---------- */
 .topbar{background:var(--teal);color:#fff;font-size:12px;font-weight:600;line-height:24px}
@@ -83,8 +85,8 @@ nav.main .dd::after{content:"";display:inline-block;width:6px;height:6px;border:
 .cd-label{font-weight:700;font-size:25px;line-height:32px;margin-top:13px}
 
 /* ---------- vé 100 suất: thiết kế dạng boarding pass, 1103 rộng, phần trái 764, phải 339 ---------- */
-.ticket{display:grid;grid-template-columns:339fr 764fr;max-width:1103px;min-height:444px;margin:61px auto 0;border-radius:12px;overflow:hidden;position:relative}
-.ticket .l{background:#2C5877;color:#fff;padding:34px 44px 34px 48px;position:relative}
+.ticket{display:grid;grid-template-columns:339fr 764fr;max-width:1103px;min-height:400px;margin:61px auto 0;border-radius:12px;overflow:hidden;position:relative}
+.ticket .l{background:#2C5877;color:#fff;padding:34px 44px 34px 48px;position:relative;display:flex;flex-direction:column;justify-content:center}
 .ticket .r{order:-1;background:#F37A20;text-align:center;padding:34px 24px 30px;display:flex;flex-direction:column;align-items:center;position:relative}
 .ticket .r::before{content:"";position:absolute;right:-1px;top:30px;bottom:30px;border-left:2px dotted #fff}
 .ticket .notch{position:absolute;left:calc(339/1103*100% - 21px);width:42px;height:42px;border-radius:50%;background:#fff;z-index:2}
