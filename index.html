@@ -91,17 +91,15 @@ nav.main .dd::after{content:"";display:inline-block;width:6px;height:6px;border:
 .ticket .notch.t{top:-21px}.ticket .notch.b{bottom:-21px}
 .bp-head{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#CFE0EC}
 .bp-head .tag{border:1px solid rgba(255,255,255,.5);border-radius:20px;padding:3px 12px;color:#fff}
-.route{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;margin-top:18px}
-.ap b{display:block;font-family:'Mulish',sans-serif;font-weight:800;font-size:64px;line-height:1;letter-spacing:.02em}
+.bp-title{font-size:30px;font-weight:700;line-height:36px;margin-top:18px;max-width:560px}
+.route{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;margin-top:20px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.35)}
+.ap b{display:block;font-family:'Mulish',sans-serif;font-weight:800;font-size:52px;line-height:1;letter-spacing:.02em}
 .ap span{display:block;font-size:14px;font-weight:500;color:#CFE0EC;margin-top:6px;text-transform:uppercase;letter-spacing:.06em}
 .ap.dst{text-align:right}
 .path{position:relative;height:44px;display:flex;align-items:center;justify-content:center}
 .path::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed rgba(255,255,255,.55)}
 .path svg{position:relative;width:38px;height:38px;background:#2C5877;padding:0 6px;box-sizing:content-box;color:var(--orange)}
 .path em{position:absolute;top:calc(50% + 20px);font-style:normal;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#CFE0EC}
-.fields{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:12px;margin-top:24px;padding:14px 0;border-top:1px solid rgba(255,255,255,.35);border-bottom:1px solid rgba(255,255,255,.35)}
-.fields div{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#CFE0EC}
-.fields b{display:block;font-size:17px;font-weight:700;letter-spacing:.03em;color:#fff;margin-top:4px}
 .incl h4{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-top:18px}
 .incl ul{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:14px}
 .incl li{font-size:15px;font-weight:500;line-height:19px;text-align:center}
@@ -253,9 +251,9 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   .ticket .r::before{left:30px;right:30px;top:-1px;bottom:auto;border-left:0;border-top:2px dotted #fff}
   .ticket .l{padding:30px 24px}
   .ticket .r{padding:34px 20px}
-  .ap b{font-size:46px}
+  .ap b{font-size:40px}
+  .bp-title{font-size:24px;line-height:30px}
   .route{gap:14px}
-  .fields{grid-template-columns:repeat(3,auto);row-gap:14px}
   .about{padding-top:80px}
   .stats{flex-direction:column;align-items:center;gap:34px}
   .sectors{padding-top:90px}
@@ -291,10 +289,10 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   .cd-digit{width:34px;height:48px;font-size:32px}
   .cd-label{font-size:15px}
   .incl ul{grid-template-columns:1fr 1fr}
-  .ap b{font-size:38px}
+  .ap b{font-size:34px}
+  .bp-title{font-size:21px;line-height:27px}
   .ap span{font-size:11px}
   .path em{display:none}
-  .fields{grid-template-columns:1fr 1fr}
   .offer-grid{grid-template-columns:1fr}
   .forms{margin-left:16px;margin-right:16px}
   .form-card header{white-space:normal;font-size:18px}
@@ -364,25 +362,19 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   <div class="cd-unit"><div class="cd-digits" data-unit="s"></div><div class="cd-label">Seconds</div></div>
 </div>
 
-<!-- 100 HOSTED BUYERS SLOTS: vé máy bay. Mã giả dùng thống nhất: chuyến QF2027, mã đặt chỗ QFHB27, ghế HB 001-100 -->
+<!-- 100 HOSTED BUYERS SLOTS: vé máy bay. Mã giả QFHB27 (mã vạch) -->
 <div class="ticket reveal" aria-label="Hosted Buyer boarding pass">
   <i class="notch t"></i><i class="notch b"></i>
   <div class="l">
-    <div class="bp-head"><span>Q-FAIR 2027 · Boarding pass</span><span class="tag">Hosted Buyer</span></div>
+    <div class="bp-head"><span>Q-FAIR 2027 · Hosted Buyer Programme</span><span class="tag">Fully sponsored</span></div>
+    <h3 class="bp-title">Your trip to Q-FAIR, sponsored by the Organiser</h3>
     <div class="route">
       <div class="ap"><b>SGN</b><span>Ho Chi Minh City</span></div>
       <div class="path"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg><em>Round trip</em></div>
       <div class="ap dst"><b>UIH</b><span>Quy Nhon</span></div>
     </div>
-    <div class="fields">
-      <div>Passenger<b>Hosted Buyer</b></div>
-      <div>Flight<b>QF2027</b></div>
-      <div>Date<b>05-08 MAR 2027</b></div>
-      <div>Seat<b>HB 001-100</b></div>
-      <div>Booking<b>QFHB27</b></div>
-    </div>
     <div class="incl">
-      <h4>Your pass includes</h4>
+      <h4>The sponsorship covers</h4>
       <ul>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Return flight HCMC ⇄ Quy Nhon</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>3 days, 2 nights in Quy Nhon</li>
@@ -393,10 +385,10 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
     </div>
   </div>
   <div class="r">
-    <div class="sup">Limited to</div>
+    <div class="sup">Only</div>
     <div class="amt">100</div>
-    <div class="vnd">Hosted buyers slots</div>
-    <div class="stub-route">SGN ⇄ UIH · QF2027</div>
+    <div class="vnd">Sponsored slots</div>
+    <div class="stub-route">05-08 MAR 2027 · QUY NHON</div>
     <div class="barcode" aria-hidden="true"></div>
     <div class="code">QFHB27</div>
     <a class="btn btn-blue" href="#" data-register>Register now</a>
