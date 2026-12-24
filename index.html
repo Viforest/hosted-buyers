@@ -21,7 +21,7 @@ img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 .page{max-width:var(--page);margin:0 auto;position:relative}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-section{scroll-margin-top:80px}
+section{scroll-margin-top:120px}
 
 /* Tiêu đề mục: Bold 40, navy, gạch cam 164×5 cách 15px */
 .h2{font-size:40px;font-weight:700;color:var(--navy);text-transform:uppercase;line-height:51px}
@@ -300,6 +300,61 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   .trip-mobile{display:grid}
   .apply .btn{width:auto;padding:0 48px}
 }
+
+/* header + footer giống website Q-Fair */
+.qw-in{max-width:1440px;margin:0 auto;padding:0 80px}
+.qw-util{background:#f4f4f2;font-family:'Be Vietnam Pro',sans-serif}
+.qw-util .qw-in{height:40px;display:flex;justify-content:flex-end;align-items:center;gap:28px;font-size:14px;color:#5e6360}
+.qw-util a{color:inherit;text-decoration:none}.qw-util a:hover{color:#231f20}
+.qw-lang{display:flex;align-items:center;gap:6px;color:#231f20}.qw-lang b{font-weight:600}.qw-lang span{color:#a9b0ad}
+.qw-bar{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #d9d9d9;font-family:'Be Vietnam Pro',sans-serif}
+.qw-bar .qw-in{height:108px;display:flex;align-items:center;gap:40px}
+.qw-logo img{display:block;height:70px;width:auto}
+.qw-nav{display:flex;gap:24px;flex:1;justify-content:center}
+.qw-nav a{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:16px;color:#231f20;text-decoration:none;padding:36px 0 33px;border-bottom:3px solid transparent}
+.qw-nav a:hover,.qw-nav a.cur{border-bottom-color:#f17921}
+.qw-nav a.next{color:#c2560b;font-weight:700}
+.qw-dd{position:relative;display:flex}
+.qw-sub{position:absolute;top:100%;left:-16px;min-width:180px;background:#fff;border:1px solid #d9d9d9;border-radius:6px;box-shadow:0 12px 32px rgba(0,0,0,.08);padding:8px 0;display:none;flex-direction:column}
+.qw-dd:hover .qw-sub,.qw-dd:focus-within .qw-sub{display:flex}
+.qw-sub a{padding:10px 16px;border:0}.qw-sub a:hover{background:#f4f4f2}
+.qw-hb{display:flex;gap:10px}
+.qw-btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:4px;font:600 15px 'Be Vietnam Pro',sans-serif;border:1.5px solid transparent;white-space:nowrap;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.qw-btn.p{background:#c2560b;color:#fff}.qw-btn.p:hover{background:#fff;color:#c2560b;border-color:#c2560b}
+.qw-btn.o{border-color:#231f20;color:#231f20;background:#fff}.qw-btn.o:hover{background:#231f20;color:#fff}
+.qw-menu{display:none;font:500 16px 'Be Vietnam Pro',sans-serif;background:none;border:1px solid #231f20;border-radius:4px;padding:10px 16px;margin-left:auto;cursor:pointer}
+.qw-foot{background:#231f20;color:#fff;font-family:'Be Vietnam Pro',sans-serif;padding-bottom:28px}
+.qw-foot a{color:inherit;text-decoration:none}
+.qw-top{display:flex;justify-content:space-between;align-items:center;gap:48px;padding:48px 0;border-bottom:1px solid #3b3637}
+.qw-top img{display:block;height:84px;width:auto}
+.qw-desc{font-size:15px;font-weight:300;line-height:1.6;color:#d0d5d3;margin:14px 0 0;max-width:380px}
+.qw-nlw h5{font-size:18px;font-weight:600;margin:0 0 6px}.qw-nlw p{font-size:14px;font-weight:300;color:#a9b0ad;margin:0 0 14px}
+.qw-nl{display:flex;gap:8px}
+.qw-nl input{width:320px;height:48px;border:1px solid #a9b0ad;border-radius:4px;padding:0 14px;font:14px 'Be Vietnam Pro',sans-serif;background:transparent;color:#fff}
+.qw-nl input::placeholder{color:#a9b0ad}
+.qw-cols{display:grid;grid-template-columns:repeat(3,1fr) 1.5fr;gap:48px;padding:48px 0}
+.qw-cols h5{font-size:16px;font-weight:600;margin:0 0 16px}
+.qw-cols ul{list-style:none;margin:0;padding:0}
+.qw-cols li{font-size:15px;font-weight:300;color:#d0d5d3;margin-bottom:11px}
+.qw-cols li a:hover{color:#fff;text-decoration:underline}
+.qw-ct li{display:grid;grid-template-columns:130px 1fr;gap:8px}.qw-ct small{color:#a9b0ad;font-size:14px}
+.qw-soc{display:flex;gap:10px;margin-top:14px}.qw-soc i{width:34px;height:34px;border-radius:50%;border:1px solid #a9b0ad;display:flex;align-items:center;justify-content:center}
+.qw-bot{display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid #3b3637;padding-top:22px;font-size:13px;color:#a9b0ad}
+.qw-bot>span{max-width:520px}
+.qw-r{display:flex;align-items:center;gap:28px;white-space:nowrap}.qw-r a:hover{color:#fff}
+.qw-r .qw-lang{color:#a9b0ad}.qw-r .qw-lang b{color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #168e89;outline-offset:2px}
+@media (max-width:1100px){
+ .qw-in{padding:0 24px}
+ .qw-bar .qw-in{height:76px;gap:16px}.qw-logo img{height:56px}
+ .qw-nav,.qw-hb{display:none}.qw-menu{display:block}
+ .qw-bar.open .qw-nav{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#fff;padding:8px 24px 20px;border-bottom:1px solid #d9d9d9;gap:0}
+ .qw-bar.open .qw-nav a{padding:14px 0;border:0}.qw-bar.open .qw-dd{flex-direction:column}.qw-bar.open .qw-sub{display:flex;position:static;border:0;box-shadow:none;padding:0 0 0 16px}
+ .qw-top{flex-direction:column;align-items:flex-start}
+ .qw-cols{grid-template-columns:1fr 1fr;gap:32px}
+ .qw-bot{flex-direction:column;align-items:flex-start;gap:14px}.qw-r{flex-wrap:wrap;gap:14px 20px}
+}
+@media (max-width:600px){.qw-util .qw-in{gap:16px;font-size:13px}.qw-cols{grid-template-columns:1fr}.qw-nl{flex-direction:column;width:100%}.qw-nl input{width:100%}}
 </style>
 </head>
 <body>
@@ -308,25 +363,12 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
      CHỈNH Ở ĐÂY (edit here): xem cuối file, mục CONFIG
      ========================================================= -->
 
-<div class="topbar"><div class="wrap">
-  <span>05-08 Mar 2027 · Nguyen Tat Thanh Square, Quy Nhon, Gia Lai, Vietnam</span>
-  <span class="lang"><a href="#">EN</a><a href="#">VI</a></span>
-</div></div>
-
-<header class="site"><div class="wrap">
-  <a class="logo" href="https://www.qfair.com.vn/"><img src="logo.png" alt="Quy Nhon International Outdoor Lifestyle Fair"></a>
-  <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
-  <nav class="main">
-    <a href="#" class="active">Home</a>
-    <a href="#">About</a>
-    <a href="#" class="dd">Exhibitors</a>
-    <a href="#" class="dd">Buyers</a>
-    <a href="#">Visitors</a>
-    <a href="#" class="dd">News</a>
-    <a href="#">Contact</a>
-  </nav>
-  <a class="search" href="#" aria-label="Search"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"/></svg></a>
-  <a class="btn-reg-top" href="#" data-register>Register</a>
+<div class="qw-util"><div class="qw-in"><a href="qfair-website/#about">About Q-Fair</a><a href="qfair-website/#news">News</a><a href="qfair-website/#contact">Contact us</a><span class="qw-lang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><b>EN</b><span>|</span><span>VI</span></span></div></div>
+<header class="qw-bar"><div class="qw-in">
+<a class="qw-logo" href="qfair-website/#home"><img src="logo-qfair.png" alt="Quy Nhon Outdoor Lifestyle Fair" width="168" height="70"></a>
+<button class="qw-menu" type="button" aria-expanded="false" onclick="var b=this.closest('.qw-bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))">Menu</button>
+<nav class="qw-nav"><a href="qfair-website/#next-exhibition" class="next">Next exhibition</a><span class="qw-dd"><a href="qfair-website/#last-exhibitions">Last exhibitions<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="qw-sub"><a href="qfair-website/#qfair-2025">Q-Fair 2025</a><a href="qfair-website/#qfair-2024">Q-Fair 2024</a></span></span><a href="qfair-website/#for-exhibitors">For exhibitors</a><a href="qfair-website/#for-buyers" class="cur">For buyers</a></nav>
+<div class="qw-hb"><a class="qw-btn p" href="qfair-website/#for-exhibitors">Become exhibitor</a><a class="qw-btn o" href="qfair-website/#for-buyers">Become visitor</a></div>
 </div></header>
 
 <!-- HERO -->
@@ -541,41 +583,15 @@ footer.site .bottom{background:#5B5B5B;color:#cfcfcf;font-size:13px;padding:10px
   </div></div>
 </section>
 
-<footer class="site">
-  <div class="wrap cols">
-    <div>
-      <h4>Q-FAIR 2027</h4>
-      <p>Quy Nhon International Outdoor Lifestyle Fair</p>
-      <ul>
-        <li>Organisers:
-          <ul class="org">
-            <li>Gia Lai Department of Industry and Trade</li>
-            <li>Gia Lai Wood and Forest Products Association (FPA Gia Lai)</li>
-            <li>Viforest Fair</li>
-          </ul>
-        </li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <ul>
-        <li>Address: 29 Street No. 5, Van Phuc Urban Area, Hiep Binh, Ho Chi Minh City, Vietnam</li>
-        <li>Email: <a href="mailto:sales@viforestfair.vn">sales@viforestfair.vn</a></li>
-      </ul>
-    </div>
-    <div class="links">
-      <h4>Q-FAIR 2027 resources</h4>
-      <ul>
-        <li><a href="#">Floor plan</a></li>
-        <li><a href="#">Brochure (VI)</a></li>
-        <li><a href="#">Brochure (EN)</a>, <a href="#">Brochure (CHN)</a></li>
-      </ul>
-      <h4 style="margin-top:18px">Partner fair</h4>
-      <ul><li><a href="https://www.hawaexpo.com/" target="_blank" rel="noopener">HawaExpo</a></li></ul>
-    </div>
-  </div>
-  <div class="bottom"><div class="wrap">©2026 Viforest Fair</div></div>
-</footer>
+<footer class="qw-foot"><div class="qw-in">
+<div class="qw-top"><div><img src="logo-qfair-white.png" alt="Quy Nhon Outdoor Lifestyle Fair" width="202" height="84"><p class="qw-desc">Quy Nhon International Outdoor Lifestyle Fair. The outdoor furniture fair in Vietnam, 5–8 March 2027, Nguyen Tat Thanh Square, Quy Nhon.</p></div>
+<div class="qw-nlw"><h5>Get fair updates</h5><p>Dates, exhibitor news and buyer programme deadlines, about once a month.</p><form class="qw-nl" onsubmit="event.preventDefault();var i=this.querySelector('input');if(i.checkValidity()){i.value='';this.querySelector('button').textContent='Subscribed'}"><input type="email" required placeholder="Your email" aria-label="Your email"><button class="qw-btn p" type="submit">Subscribe</button></form></div></div>
+<div class="qw-cols"><div><h5>Q-Fair 2027</h5><ul><li><a href="qfair-website/#next-exhibition">Next exhibition</a></li><li><a href="qfair-website/#next-exhibition">Product categories</a></li><li><a href="qfair-website/#next-exhibition">Programme and events</a></li><li><a href="qfair-website/#next-exhibition">Floor plan</a></li><li><a href="qfair-website/#last-exhibitions">Last exhibitions</a></li></ul></div>
+<div><h5>Exhibitors</h5><ul><li><a href="qfair-website/#for-exhibitors">Why exhibit</a></li><li><a href="qfair-website/#for-exhibitors">Exhibitor support</a></li><li><a href="qfair-website/#for-exhibitors">Booth packages</a></li><li><a href="qfair-website/#for-exhibitors">Book a booth</a></li><li><a href="qfair-website/#for-exhibitors">Exhibitor services</a></li></ul></div>
+<div><h5>Buyers</h5><ul><li><a href="#top">Hosted Buyer Programme</a></li><li><a href="#top">How to apply</a></li><li><a href="qfair-website/#for-buyers">Travel and accommodation</a></li><li><a href="qfair-website/#for-buyers">Who is exhibiting</a></li><li><a href="qfair-website/#for-buyers">Register as visitor</a></li></ul></div>
+<div class="qw-ct"><h5>Contact</h5><ul><li><small>Exhibitor sales</small><a href="tel:+84913923027">0913 923 027</a></li><li><small>Buyers</small><a href="tel:+84907515304">0907 515 304</a></li><li><small>Media, partners</small><a href="tel:+84773539500">0773 539 500</a></li><li><small>Email</small><a href="mailto:sales@viforestfair.vn">sales@viforestfair.vn</a></li></ul><div class="qw-soc"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></i><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></i><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></i><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></i></div></div></div>
+<div class="qw-bot"><span>© 2026 Q-Fair. Organized by Gia Lai Department of Industry and Trade, FPA Gia Lai and Viforest Fair.</span><div class="qw-r"><a href="qfair-website/#about">About Q-Fair</a><a href="qfair-website/#news">News</a><a href="qfair-website/#contact">Contact us</a><span>Privacy policy</span><span>Terms of use</span><span class="qw-lang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><b>EN</b><span>|</span><span>VI</span></span></div></div>
+</div></footer>
 
 <script>
 /* ======================= CONFIG ======================= */
